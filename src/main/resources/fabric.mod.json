@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "smile_mob",
+  "version": "${version}",
+  "name": "Smile Mob",
+  "description": "A cheerful but powerful yellow companion that protects its player.",
+  "authors": ["xuipenic"],
+  "contact": {
+    "sources": "https://github.com/xuipenic/-"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.xuipenic.smilemob.SmileMobMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
